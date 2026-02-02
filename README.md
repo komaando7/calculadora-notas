@@ -1,8 +1,8 @@
-\# Proyecto: Calculadora de Notas
+ Proyecto: Calculadora de Notas
 
 
 
-Alumno/a: Tu nombre y apellidos  
+Alumno/a: Alex Arias
 
 Módulo: Entornos de Desarrollo  
 
@@ -10,7 +10,6 @@ Ciclo: 1º DAW
 
 
 
-\## Descripción
 
 Aplicación web sencilla que permite calcular la media de varias notas introducidas por el usuario.
 
@@ -20,7 +19,7 @@ Este proyecto se ha realizado como práctica para aprender el uso básico de Git
 
 
 
-\## Objetivo de la práctica
+
 
 \- Aprender a usar Git desde PowerShell.
 
@@ -46,7 +45,7 @@ Este proyecto se ha realizado como práctica para aprender el uso básico de Git
 
 
 
-\## Archivos del proyecto
+Archivos del proyecto
 
 \- index.html
 
@@ -57,8 +56,7 @@ Este proyecto se ha realizado como práctica para aprender el uso básico de Git
 \- README.md
 
 
-
-\## Tecnologías utilizadas
+Tecnologías utilizadas
 
 \- HTML
 
